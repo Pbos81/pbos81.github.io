@@ -37,7 +37,7 @@ if (sermonFilter) {
       if (match) visible++;
     }
     for (const group of groups) group.hidden = !group.querySelector('[data-archive-item]:not([hidden])');
-    count.textContent = visible + (visible === 1 ? ' sermon' : ' sermons');
+    count.textContent = visible + (visible === 1 ? ' audio sermon' : ' audio sermons');
     empty.hidden = visible !== 0;
   }
   search.addEventListener('input', applyFilters);
