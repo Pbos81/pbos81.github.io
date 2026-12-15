@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,nofollow">
-  <meta name="description" content="Selected sermons by Philmont Bostic.">
+  <meta name="description" content="Browse the sermon archive, including audio recordings and video preaching.">
   <title>Sermons | Philmont Bostic, Ph.D.</title>
   <link rel="stylesheet" href="site.css">
   <script src="site.js" defer></script>
@@ -22,16 +22,89 @@
       </nav>
     </div>
   </header>
-  <main id="main" class="page-main">
+  <main id="main" class="page-main archive-main">
     <section id="sermons" class="tinted">
       <div class="wrap">
-        <div class="section-head"><p class="eyebrow">Preaching</p><h1>Selected sermons</h1><p>My preaching seeks to bring Scripture into conversation with lived faith, drawing listeners into theological reflection and Christian practice.</p></div>
-        <div class="list-grid">
-          <article class="list-card"><span class="meta">March 2026</span><h3>When Good People Do Nothing</h3><a href="https://philmontbostic.com/sermons/when-good-people-do-nothing">View sermon</a></article>
-          <article class="list-card"><span class="meta">March 2026</span><h3>Where You Sit Determines Where You Stand</h3><a href="https://philmontbostic.com/sermons/where-you-sit-determines-where-you-stand">View sermon</a></article>
-          <article class="list-card"><span class="meta">March 2026</span><h3>It’s Inconvenient</h3><a href="https://philmontbostic.com/sermons/its-inconvenient">View sermon</a></article>
+        <div class="section-head"><p class="eyebrow">Preaching</p><h1>Sermon archive</h1><p>Explore audio recordings and video sermons that bring Scripture into conversation with lived faith.</p></div>
+        <div class="archive-filter" id="sermon-filter" hidden>
+          <div><label for="sermon-search">Search sermons</label><input type="search" id="sermon-search" placeholder="Search by title" autocomplete="off"></div>
+          <div><label for="sermon-year">Publication year</label><select id="sermon-year"><option value="">All years</option><option value="2026">2026</option><option value="2022">2022</option><option value="2021">2021</option><option value="2020">2020</option><option value="2019">2019</option></select></div>
+          <button type="button" class="button button-out" id="sermon-reset">Clear filters</button>
         </div>
-        <a class="button button-out" href="https://philmontbostic.com/sermons">Browse sermon archive</a>
+        <p id="sermon-count" class="archive-count" aria-live="polite">47 sermons</p>
+        <p class="archive-empty" id="sermon-empty" hidden>No sermons match your search. Try another title or year.</p>
+        <section class="archive-group" data-year-group="2026" aria-labelledby="year-2026">
+          <h2 class="archive-group-title" id="year-2026">2026</h2>
+          <div class="archive-grid">
+            <article class="archive-card" data-archive-item data-year="2026" data-title="When Good People Do Nothing"><p class="meta"><time datetime="2026-03-07">March 7, 2026</time> <span aria-hidden="true">·</span> Audio · 22 min</p><h3><a href="sermons/when-good-people-do-nothing.html">When Good People Do Nothing</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2026" data-title="Where You Sit Determines where you stand"><p class="meta"><time datetime="2026-03-07">March 7, 2026</time> <span aria-hidden="true">·</span> Audio · 25 min</p><h3><a href="sermons/where-you-sit-determines-where-you-stand.html">Where You Sit Determines where you stand</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2026" data-title="Its Inconvenient"><p class="meta"><time datetime="2026-03-07">March 7, 2026</time> <span aria-hidden="true">·</span> Audio · 27 min</p><h3><a href="sermons/its-inconvenient.html">Its Inconvenient</a></h3></article>
+          </div>
+        </section>
+        <section class="archive-group" data-year-group="2022" aria-labelledby="year-2022">
+          <h2 class="archive-group-title" id="year-2022">2022</h2>
+          <div class="archive-grid">
+            <article class="archive-card" data-archive-item data-year="2022" data-title="I Change My Minds"><p class="meta"><time datetime="2022-02-13">February 13, 2022</time> <span aria-hidden="true">·</span> Audio · 25 min</p><h3><a href="sermons/i-change-my-minds.html">I Change My Minds</a></h3></article>
+          </div>
+        </section>
+        <section class="archive-group" data-year-group="2021" aria-labelledby="year-2021">
+          <h2 class="archive-group-title" id="year-2021">2021</h2>
+          <div class="archive-grid">
+            <article class="archive-card" data-archive-item data-year="2021" data-title="When God Checks You"><p class="meta"><time datetime="2021-10-18">October 18, 2021</time> <span aria-hidden="true">·</span> Audio · 49 min</p><h3><a href="sermons/when-god-checks-you.html">When God Checks You</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2021" data-title="Overcoming Obstacles"><p class="meta"><time datetime="2021-09-05">September 5, 2021</time> <span aria-hidden="true">·</span> Audio · 29 min</p><h3><a href="sermons/overcoming-obstacles.html">Overcoming Obstacles</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2021" data-title="You Still Have something left"><p class="meta"><time datetime="2021-06-28">June 28, 2021</time> <span aria-hidden="true">·</span> Audio · 30 min</p><h3><a href="sermons/you-still-have-something-left.html">You Still Have something left</a></h3></article>
+          </div>
+        </section>
+        <section class="archive-group" data-year-group="2020" aria-labelledby="year-2020">
+          <h2 class="archive-group-title" id="year-2020">2020</h2>
+          <div class="archive-grid">
+            <article class="archive-card" data-archive-item data-year="2020" data-title="The Progress of Peter- Risk it All"><p class="meta"><time datetime="2020-09-06">September 6, 2020</time> <span aria-hidden="true">·</span> Audio · 36 min</p><h3><a href="sermons/the-progress-of-peter-risk-it-all.html">The Progress of Peter- Risk it All</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2020" data-title="The Lesson of Lot- Choose Destiny"><p class="meta"><time datetime="2020-08-04">August 4, 2020</time> <span aria-hidden="true">·</span> Audio · 28 min</p><h3><a href="sermons/the-lesson-of-lot-choose-destiny.html">The Lesson of Lot- Choose Destiny</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2020" data-title="The Lessons of Lot-Quit Running"><p class="meta"><time datetime="2020-08-04">August 4, 2020</time> <span aria-hidden="true">·</span> Audio · 27 min</p><h3><a href="sermons/the-lessons-of-lot-quit-running.html">The Lessons of Lot-Quit Running</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2020" data-title="Stretched in Uncomfortable Situations"><p class="meta"><time datetime="2020-07-19">July 19, 2020</time> <span aria-hidden="true">·</span> Audio · 26 min</p><h3><a href="sermons/stretched-in-uncomfortable-situations.html">Stretched in Uncomfortable Situations</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2020" data-title="Change is Coming"><p class="meta"><time datetime="2020-06-14">June 14, 2020</time> <span aria-hidden="true">·</span> Audio · 20 min</p><h3><a href="sermons/change-is-coming.html">Change is Coming</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2020" data-title="Can We Talk"><p class="meta"><time datetime="2020-06-07">June 7, 2020</time> <span aria-hidden="true">·</span> Audio · 26 min</p><h3><a href="sermons/can-we-talk.html">Can We Talk</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2020" data-title="When Blood Cries"><p class="meta"><time datetime="2020-06-03">June 3, 2020</time> <span aria-hidden="true">·</span> Audio · 27 min</p><h3><a href="sermons/when-blood-cries.html">When Blood Cries</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2020" data-title="Getting Stoned"><p class="meta"><time datetime="2020-05-17">May 17, 2020</time> <span aria-hidden="true">·</span> Audio · 33 min</p><h3><a href="sermons/getting-stoned.html">Getting Stoned</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2020" data-title="Your Yes Cost Something"><p class="meta"><time datetime="2020-05-17">May 17, 2020</time> <span aria-hidden="true">·</span> Audio · 21 min</p><h3><a href="sermons/your-yes-cost-something.html">Your Yes Cost Something</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2020" data-title="I Need You To Fly"><p class="meta"><time datetime="2020-05-17">May 17, 2020</time> <span aria-hidden="true">·</span> Audio · 26 min</p><h3><a href="sermons/i-need-you-to-fly.html">I Need You To Fly</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2020" data-title="He Changed My Name"><p class="meta"><time datetime="2020-05-17">May 17, 2020</time> <span aria-hidden="true">·</span> Audio · 21 min</p><h3><a href="sermons/he-changed-my-name.html">He Changed My Name</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2020" data-title="Recognizing the Real Ones"><p class="meta"><time datetime="2020-05-03">May 3, 2020</time> <span aria-hidden="true">·</span> Audio · 36 min</p><h3><a href="sermons/recognizing-the-real-ones.html">Recognizing the Real Ones</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2020" data-title="Coming out Better Than I went in"><p class="meta"><time datetime="2020-04-26">April 26, 2020</time> <span aria-hidden="true">·</span> Audio · 28 min</p><h3><a href="sermons/coming-out-better-than-i-went-in.html">Coming out Better Than I went in</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2020" data-title="God Doesn’t Want Your Leftovers"><p class="meta"><time datetime="2020-04-23">April 23, 2020</time> <span aria-hidden="true">·</span> Audio · 22 min</p><h3><a href="sermons/god-doesnt-want-your-leftovers.html">God Doesn’t Want Your Leftovers</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2020" data-title="Serving a purpose"><p class="meta"><time datetime="2020-04-23">April 23, 2020</time> <span aria-hidden="true">·</span> Audio · 24 min</p><h3><a href="sermons/serving-a-purpose.html">Serving a purpose</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2020" data-title="Scarred"><p class="meta"><time datetime="2020-04-19">April 19, 2020</time> <span aria-hidden="true">·</span> Audio · 26 min</p><h3><a href="sermons/scarred.html">Scarred</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2020" data-title="I’m Focused"><p class="meta"><time datetime="2020-04-12">April 12, 2020</time> <span aria-hidden="true">·</span> Audio · 25 min</p><h3><a href="sermons/im-focused.html">I’m Focused</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2020" data-title="Hard Times"><p class="meta"><time datetime="2020-04-05">April 5, 2020</time> <span aria-hidden="true">·</span> Audio · 22 min</p><h3><a href="sermons/hard-times.html">Hard Times</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2020" data-title="Sit Down, Be Humble"><p class="meta"><time datetime="2020-04-05">April 5, 2020</time> <span aria-hidden="true">·</span> Audio · 34 min</p><h3><a href="sermons/sit-down-be-humble.html">Sit Down, Be Humble</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2020" data-title="I Won’t Complain"><p class="meta"><time datetime="2020-03-16">March 16, 2020</time> <span aria-hidden="true">·</span> Audio · 31 min</p><h3><a href="sermons/i-wont-complain.html">I Won’t Complain</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2020" data-title="When God is Fed Up"><p class="meta"><time datetime="2020-03-01">March 1, 2020</time> <span aria-hidden="true">·</span> Audio · 23 min</p><h3><a href="sermons/when-god-is-fed-up.html">When God is Fed Up</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2020" data-title="Taking What Is Mine"><p class="meta"><time datetime="2020-03-01">March 1, 2020</time> <span aria-hidden="true">·</span> Audio · 25 min</p><h3><a href="sermons/taking-what-is-mine.html">Taking What Is Mine</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2020" data-title="We Get What We Deserve"><p class="meta"><time datetime="2020-03-01">March 1, 2020</time> <span aria-hidden="true">·</span> Audio · 27 min</p><h3><a href="sermons/we-get-what-we-deserve.html">We Get What We Deserve</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2020" data-title="When We Do Nothing"><p class="meta"><time datetime="2020-03-01">March 1, 2020</time> <span aria-hidden="true">·</span> Audio · 31 min</p><h3><a href="sermons/when-we-do-nothing.html">When We Do Nothing</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2020" data-title="It’s time to Quit"><p class="meta"><time datetime="2020-03-01">March 1, 2020</time> <span aria-hidden="true">·</span> Audio · 26 min</p><h3><a href="sermons/its-time-to-quit.html">It’s time to Quit</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2020" data-title="Keeping Your Tools Sharp"><p class="meta"><time datetime="2020-03-01">March 1, 2020</time> <span aria-hidden="true">·</span> Audio · 20 min</p><h3><a href="sermons/keeping-your-tools-sharp.html">Keeping Your Tools Sharp</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2020" data-title="I Don’t want to be Sober"><p class="meta"><time datetime="2020-01-12">January 12, 2020</time> <span aria-hidden="true">·</span> Audio · 22 min</p><h3><a href="sermons/i-dont-want-to-be-sober.html">I Don’t want to be Sober</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2020" data-title="Soul Food"><p class="meta"><time datetime="2020-01-12">January 12, 2020</time> <span aria-hidden="true">·</span> Audio · 29 min</p><h3><a href="sermons/soul-food.html">Soul Food</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2020" data-title="Comfort over Kingdom"><p class="meta"><time datetime="2020-01-12">January 12, 2020</time> <span aria-hidden="true">·</span> Audio</p><h3><a href="sermons/comfort-over-kingdom.html">Comfort over Kingdom</a></h3></article>
+          </div>
+        </section>
+        <section class="archive-group" data-year-group="2019" aria-labelledby="year-2019">
+          <h2 class="archive-group-title" id="year-2019">2019</h2>
+          <div class="archive-grid">
+            <article class="archive-card" data-archive-item data-year="2019" data-title="The Joy of Looking Foolish"><p class="meta"><time datetime="2019-12-22">December 22, 2019</time> <span aria-hidden="true">·</span> Audio</p><h3><a href="sermons/the-joy-of-looking-foolish.html">The Joy of Looking Foolish</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2019" data-title="Overcoming Doubt"><p class="meta"><time datetime="2019-12-15">December 15, 2019</time> <span aria-hidden="true">·</span> Audio · 28 min</p><h3><a href="sermons/overcoming-doubt.html">Overcoming Doubt</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2019" data-title="God has no Grandchildren"><p class="meta"><time datetime="2019-12-09">December 9, 2019</time> <span aria-hidden="true">·</span> Audio · 34 min</p><h3><a href="sermons/god-has-no-grandchildren.html">God has no Grandchildren</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2019" data-title="In Times of Trouble"><p class="meta"><time datetime="2019-11-27">November 27, 2019</time> <span aria-hidden="true">·</span> Audio · 30 min</p><h3><a href="sermons/in-times-of-trouble.html">In Times of Trouble</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2019" data-title="Quit Chirping"><p class="meta"><time datetime="2019-09-30">September 30, 2019</time> <span aria-hidden="true">·</span> Audio · 27 min</p><h3><a href="sermons/quit-chirping.html">Quit Chirping</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2019" data-title="This Word is For you"><p class="meta"><time datetime="2019-09-26">September 26, 2019</time> <span aria-hidden="true">·</span> Audio</p><h3><a href="sermons/this-word-is-for-you.html">This Word is For you</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2019" data-title="From Faith to Foot steps"><p class="meta"><time datetime="2019-09-17">September 17, 2019</time> <span aria-hidden="true">·</span> Video</p><h3><a href="sermons/from-faith-to-foot-steps.html">From Faith to Foot steps</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2019" data-title="From Hearer to Doers: From Faith to Foot steps"><p class="meta"><time datetime="2019-09-15">September 15, 2019</time> <span aria-hidden="true">·</span> Audio · 24 min</p><h3><a href="sermons/from-hearer-to-doers-from-faith-to-foot-steps.html">From Hearer to Doers: From Faith to Foot steps</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2019" data-title="Giving You The Best That I Got"><p class="meta"><time datetime="2019-09-11">September 11, 2019</time> <span aria-hidden="true">·</span> Audio · 26 min</p><h3><a href="sermons/giving-you-the-best-that-i-got.html">Giving You The Best That I Got</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2019" data-title="When Life Happens"><p class="meta"><time datetime="2019-08-24">August 24, 2019</time> <span aria-hidden="true">·</span> Audio · 28 min</p><h3><a href="sermons/when-life-happens.html">When Life Happens</a></h3></article>
+            <article class="archive-card" data-archive-item data-year="2019" data-title="Let it Go"><p class="meta"><time datetime="2019-08-24">August 24, 2019</time> <span aria-hidden="true">·</span> Audio · 29 min</p><h3><a href="sermons/let-it-go.html">Let it Go</a></h3></article>
+          </div>
+        </section>
       </div>
     </section>
   </main>
