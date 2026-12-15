@@ -135,10 +135,20 @@
     .cv-box .cv-header h3{border:0;margin:0;padding:0;font-size:2.2rem}
     .cv-box .cv-header p{color:var(--muted);margin-top:5px}
     .contacts{background:var(--teal-dark);color:white}
-    .contacts .wrap{display:flex;justify-content:space-between;align-items:center;gap:40px}
+    .contacts .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:start;gap:clamp(30px,6vw,80px)}
     .contacts h2{margin-bottom:1rem}
     .contacts .eyebrow{color:#e2be85}
     .contacts p{max-width:680px;color:#e2e9e3}
+    .contact-form{background:var(--paper);color:var(--ink);padding:clamp(22px,4vw,34px);border-top:4px solid var(--gold);display:grid;gap:16px;min-width:0}
+    .contact-fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .contact-field{display:grid;gap:5px;min-width:0}
+    .contact-field label{font-weight:650;font-size:.9rem;line-height:1.4}
+    .contact-field input,.contact-field textarea{width:100%;border:1px solid #aebdb8;border-radius:3px;background:white;color:var(--ink);font:inherit;padding:.65rem .8rem;min-width:0;min-height:46px}
+    .contact-field textarea{min-height:132px;resize:vertical}
+    .contact-field input:focus-visible,.contact-field textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+    .contact-form .button{justify-self:start}
+    .contact-form .form-note{font-size:.81rem;line-height:1.5;color:var(--muted)}
+    .contact-trap{display:none!important}
     footer{background:#0c2a2b;color:#cdd7d2;padding:25px 0;font-size:.87rem}
     footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px}
     footer a{color:#e7d2ac}
@@ -170,7 +180,9 @@
       .course-grid,.list-grid{grid-template-columns:1fr}
       .cv-box{padding:23px 19px}
       .cv-box .cv-header{flex-direction:column}
-      .contacts .wrap,footer .wrap{flex-direction:column;align-items:start;gap:15px}
+      .contacts .wrap{grid-template-columns:1fr;gap:25px}
+      .contact-fields{grid-template-columns:1fr}
+      footer .wrap{flex-direction:column;align-items:start;gap:15px}
       .contacts .button{width:100%}
     }
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -195,7 +207,7 @@
         <span class="brand-sub">Pastor &amp; Scholar</span>
       </a>
       <nav aria-label="Main navigation">
-        <a href="#about">About</a><a href="#research">Research</a><a href="#teaching">Teaching</a><a href="#ministry">Ministry</a><a href="#sermons">Sermons</a><a href="#writing">Writing</a><a href="#cv">CV</a>
+        <a href="#about">About</a><a href="#research">Research</a><a href="#teaching">Teaching</a><a href="#ministry">Ministry</a><a href="#sermons">Sermons</a><a href="#writing">Writing</a><a href="#cv">CV</a><a href="#contact">Contact</a>
       </nav>
     </div>
   </header>
@@ -369,6 +381,38 @@
           <h3>Honors and professional memberships</h3>
           <ul><li>Theta Alpha Kappa, 2024.</li><li>President’s Award, International Ministers and Lay Association, 2022.</li><li>Catholic Theological Society of America; Academy of Homiletics; Association of Practical Theology; American Academy of Religion; American Humor Studies Association; Association for the Study of Play; International Society for Humor Studies.</li></ul>
         </div>
+      </div>
+    </section>
+    <section id="contact" class="contacts" aria-labelledby="contact-heading">
+      <div class="wrap">
+        <div>
+          <h2 id="contact-heading">Get in touch</h2>
+          <p>I welcome inquiries about academic opportunities, research collaboration, teaching, preaching, and ministry.</p>
+          <p>To request my full CV, teaching materials, or discuss a professional opportunity, please send a message using the form.</p>
+        </div>
+        <form class="contact-form" action="https://formspree.io/f/xbgyyaoa" method="POST" aria-label="Contact Philmont Bostic">
+          <div class="contact-fields">
+            <div class="contact-field">
+              <label for="contact-name">Name</label>
+              <input id="contact-name" name="name" type="text" autocomplete="name" maxlength="150" required>
+            </div>
+            <div class="contact-field">
+              <label for="contact-email">Email address</label>
+              <input id="contact-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+            </div>
+          </div>
+          <div class="contact-field">
+            <label for="contact-subject">Subject</label>
+            <input id="contact-subject" name="subject" type="text" maxlength="200" required>
+          </div>
+          <div class="contact-field">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="5" maxlength="6000" required></textarea>
+          </div>
+          <div class="contact-trap" aria-hidden="true"><input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+          <button type="submit" class="button button-dark">Send message</button>
+          <p class="form-note">Messages are delivered via Formspree. Please do not include confidential or sensitive information.</p>
+        </form>
       </div>
     </section>
   </main>
